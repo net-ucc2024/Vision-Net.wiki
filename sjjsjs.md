@@ -1,3 +1,4 @@
-![imagen]("C:\Users\juan1\OneDrive\Documentos\ACTIVIDAD 2.docx")
 
+
+[ACTIVIDAD 2.docx](https://github.com/user-attachments/files/17860251/ACTIVIDAD.2.docx)
 
